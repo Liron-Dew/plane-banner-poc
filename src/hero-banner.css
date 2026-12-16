@@ -1,0 +1,58 @@
+.hero-banner-title {
+  color: #181a26;
+  font-family: var(--font-secondary);
+  text-align: left;
+}
+.hero-banner-title-kicker {
+  display: block;
+  color: #767178;
+  opacity: .7;
+  font-weight: 400;
+  font-size: var(--fs110);
+  line-height: .84;
+}
+.hero-banner-title-line {
+  display: flex;
+  align-items: center;
+  gap: var(--fs20);
+  font-size: var(--fs199);
+  font-weight: 700;
+  letter-spacing: calc(-1 * var(--fs5));
+  line-height: .94;
+  height: 1lh;
+}
+.hero-banner-title-word {
+  font-size: calc(100% * var(--hero-banner-word-scale, 1));
+  white-space: pre;
+}
+.hero-banner-title-caret {
+  flex: 0 0 var(--fs10);
+  height: 73%;
+  background: #181a26;
+  opacity: .12;
+}
+.hero-banner-details { text-align: center; }
+.hero-banner-details p {
+  max-width: min(100%, 38vw);
+  margin: var(--fs12) auto var(--fs40);
+  font-family: var(--font-primary);
+  font-size: var(--fs22);
+  line-height: 1.27;
+  color: #676b73;
+}
+.hero-banner-details .pill {
+  pointer-events: auto;
+  min-height: max(44px, var(--fs60));
+}
+
+@media (max-width: 719px) {
+  .hero-banner-title { text-align: center; }
+  .hero-banner-title-kicker { font-size: clamp(32px, 6.2vw, 68px); }
+  .hero-banner-title-line { justify-content: center; font-size: clamp(58px, 14vw, 96px); }
+  .hero-banner-details p { max-width: min(100%, 39ch); margin: 14px auto; font-size: var(--compact-body, 16px); }
+}
+@media (min-aspect-ratio: 2 / 1) and (min-width: 720px) {
+  .hero-banner-title-kicker { font-size: min(var(--fs110), 10vh); }
+  .hero-banner-title-line { font-size: min(var(--fs199), 18vh); }
+  .hero-banner-details p { margin-bottom: var(--fs24); }
+}

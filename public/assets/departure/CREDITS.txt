@@ -1,0 +1,15 @@
+# Option 3 · Departure
+
+Aircraft
+- Detailed Cessna GLB supplied for this POC. Embedded textures were resized and repacked as WebP for web delivery. The original geometry, livery and skin were retained.
+- The static fallback uses the second aircraft in Vestta's original homepage banner.
+
+Clouds
+- The sky plate comes from Vestta's existing homepage artwork.
+- Additional moving cloud layers are derived from Clouds with Transparency by WickedInsignia under CC0 1.0.
+  https://opengameart.org/content/clouds-with-transparency
+  https://creativecommons.org/publicdomain/zero/1.0/
+
+Reference
+- Hi Fly's live sky composition and interactive aircraft served as motion references.
+  https://hifly.aero/

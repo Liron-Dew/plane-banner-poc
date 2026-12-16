@@ -1,0 +1,10 @@
+Aircraft
+- High-wing trainer reconstructed from the second Vestta homepage banner aircraft.
+- Rebuilt for the standalone POC with tools/build-banner-aircraft.py.
+- The original Vestta banner image provides the static fallback for this option.
+Clouds
+- Clouds with Transparency by WickedInsignia.
+  https://opengameart.org/content/clouds-with-transparency
+- FX_CloudAlpha01, FX_CloudAlpha05, and FX_CloudAlpha03 were cropped, resized,
+  encoded as WebP, and renamed as distant bank, mid wisps, and foreground.
+- CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
